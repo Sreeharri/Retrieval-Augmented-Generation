@@ -1,0 +1,26 @@
+{
+  "chunks": [
+    {
+      "number": "4",
+      "title": "dsa",
+      "start": 0.0,
+      "end": 7.640000000000001,
+      "text": " Data structures and algorithms, or DSA, form the foundation of efficient programming."
+    },
+    {
+      "number": "4",
+      "title": "dsa",
+      "start": 7.640000000000001,
+      "end": 15.08,
+      "text": " Data structures organize information, while algorithms define the steps to solve a problem."
+    },
+    {
+      "number": "4",
+      "title": "dsa",
+      "start": 15.08,
+      "end": 20.28,
+      "text": " Together, they help developers write faster and more optimized code."
+    }
+  ],
+  "text": " Data structures and algorithms, or DSA, form the foundation of efficient programming. Data structures organize information, while algorithms define the steps to solve a problem. Together, they help developers write faster and more optimized code."
+}

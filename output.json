@@ -1,0 +1,17 @@
+[
+    {
+        "start": 0.0,
+        "end": 7.640000000000001,
+        "text": " Data structures and algorithms, or DSA, form the foundation of efficient programming."
+    },
+    {
+        "start": 7.640000000000001,
+        "end": 15.08,
+        "text": " Data structures organize information, while algorithms define the steps to solve a problem."
+    },
+    {
+        "start": 15.08,
+        "end": 20.28,
+        "text": " Together, they help developers write faster and more optimized code."
+    }
+]
